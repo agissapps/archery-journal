@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>(function(){try{var k='aj-idioma',U={"en":"en/arqueria.html","fr":"fr/arqueria.html","pt":"pt/arqueria.html","it":"it/arqueria.html"};if(/bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent))return;var w=localStorage.getItem(k);if(!w){var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length&&!w;i++){var c=String(ls[i]).slice(0,2).toLowerCase();if(c==='es'||U[c])w=c;}w=w||'en';localStorage.setItem(k,w);}var r=document.referrer;if(w!=='es'&&U[w]&&!(r&&new URL(r).host===location.host))location.replace(U[w]+location.hash);}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arquería explicada · Archery Journal</title>
 <meta name="description" content="Arquería explicada: la paradoja del arquero, codo de cuerda, brace height, nocking point, spine y más, con fuentes.">
@@ -9,6 +10,9 @@
 <link rel="canonical" href="https://archeryjournal.app/arqueria.html">
 <link rel="alternate" hreflang="es" href="https://archeryjournal.app/arqueria.html">
 <link rel="alternate" hreflang="en" href="https://archeryjournal.app/en/arqueria.html">
+<link rel="alternate" hreflang="fr" href="https://archeryjournal.app/fr/arqueria.html">
+<link rel="alternate" hreflang="pt" href="https://archeryjournal.app/pt/arqueria.html">
+<link rel="alternate" hreflang="it" href="https://archeryjournal.app/it/arqueria.html">
 <link rel="alternate" hreflang="x-default" href="https://archeryjournal.app/arqueria.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Arquería explicada · Archery Journal">
@@ -19,7 +23,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/estilo.css?v=99805e80">
+<link rel="stylesheet" href="assets/estilo.css?v=7f18f231">
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -29,7 +33,7 @@
     <a href="index.html">La app</a>
     <a href="arqueria.html" aria-current="page">Arquería</a>
   </nav>
-  <a class="idioma" href="en/arqueria.html" hreflang="en" lang="en">English</a>
+  <details class="idioma-sel"><summary aria-label="Idioma: Español (ES)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3.2 3 15.8 0 19M12 2.5c-3 3.2-3 15.8 0 19"/></g></svg><span>ES</span></summary><ul><li><a href="arqueria.html" hreflang="es" lang="es" data-idioma="es" aria-current="true">Español</a></li><li><a href="en/arqueria.html" hreflang="en" lang="en" data-idioma="en">English</a></li><li><a href="fr/arqueria.html" hreflang="fr" lang="fr" data-idioma="fr">Français</a></li><li><a href="pt/arqueria.html" hreflang="pt" lang="pt" data-idioma="pt">Português</a></li><li><a href="it/arqueria.html" hreflang="it" lang="it" data-idioma="it">Italiano</a></li></ul></details>
 </div></header>
 <main id="contenido">
   <section class="arq-cab"><div class="aros" aria-hidden="true"></div><div class="in">
@@ -47,7 +51,18 @@
 </main>
 <footer class="pie"><div class="in">
   <p>Archery Journal es de Agiss. Contacto: <a href="mailto:agiss.apps@gmail.com">agiss.apps@gmail.com</a></p>
-  <p><a href="terminos.html">Términos y condiciones</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="https://www.instagram.com/archery.journal/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@archery.journal" rel="noopener">TikTok</a></p>
+  <p><a href="terminos.html#es">Términos y condiciones</a> · <a href="privacidad.html#es">Política de privacidad</a> · <a href="https://www.instagram.com/archery.journal/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@archery.journal" rel="noopener">TikTok</a></p>
 </div></footer>
+<script>
+(function () {
+  var d = document.querySelector(".idioma-sel");
+  if (!d) return;
+  d.querySelectorAll("a[data-idioma]").forEach(function (a) {
+    a.addEventListener("click", function () { try { localStorage.setItem("aj-idioma", a.dataset.idioma); } catch (e) {} });
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && d.open) { d.open = false; d.querySelector("summary").focus(); } });
+})();
+</script>
 </body>
 </html>
