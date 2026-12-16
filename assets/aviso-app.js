@@ -14,11 +14,11 @@
   } catch (e) { if (!forzar) return; }
 
   var TX = {
-    es: { tit: "También tenemos app", sub: "Tu diario de tiro con arco. Gratis.", seguir: "Seguir leyendo", cerrar: "Cerrar" },
-    en: { tit: "We also have an app", sub: "Your archery diary. Free.", seguir: "Keep reading", cerrar: "Close" },
-    fr: { tit: "Nous avons aussi une app", sub: "Ton carnet de tir à l'arc. Gratuit.", seguir: "Continuer la lecture", cerrar: "Fermer" },
-    pt: { tit: "Também temos um app", sub: "Seu diário de tiro com arco. Grátis.", seguir: "Continuar lendo", cerrar: "Fechar" },
-    it: { tit: "Abbiamo anche un'app", sub: "Il tuo diario di tiro con l'arco. Gratis.", seguir: "Continua a leggere", cerrar: "Chiudi" }
+    es: { nota: "Por ahora el registro es solo con el código de tu academia.", tit: "También tenemos app", sub: "Tu diario de tiro con arco. Gratis.", seguir: "Seguir leyendo", cerrar: "Cerrar" },
+    en: { nota: "For now, sign-up is only with your academy's code.", tit: "We also have an app", sub: "Your archery diary. Free.", seguir: "Keep reading", cerrar: "Close" },
+    fr: { nota: "Pour l'instant, l'inscription se fait uniquement avec le code de ton académie.", tit: "Nous avons aussi une app", sub: "Ton carnet de tir à l'arc. Gratuit.", seguir: "Continuer la lecture", cerrar: "Fermer" },
+    pt: { nota: "Por enquanto, o cadastro é só com o código da sua academia.", tit: "Também temos um app", sub: "Seu diário de tiro com arco. Grátis.", seguir: "Continuar lendo", cerrar: "Fechar" },
+    it: { nota: "Per ora la registrazione è solo con il codice della tua accademia.", tit: "Abbiamo anche un'app", sub: "Il tuo diario di tiro con l'arco. Gratis.", seguir: "Continua a leggere", cerrar: "Chiudi" }
   };
   var lang = (document.documentElement.lang || "es").slice(0, 2);
   var t = TX[lang] || TX.es;
@@ -38,7 +38,7 @@
     ".aj-av ul{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:6px}" +
     ".aj-av li{display:flex;gap:8px;align-items:center;font-weight:700}" +
     ".aj-av li:before{content:'';flex:none;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle,#fcc93a 0 30%,#e03e32 31% 55%,#2563EB 56%)}" +
-    ".aj-av .tiendas{margin:4px 0 18px}" +
+    ".aj-av .tiendas{margin:4px 0 10px}.aj-av p.aj-av-nota{font-size:.88rem;margin:0 0 18px}" +
     ".aj-av .tiendas .mano,.aj-av .tiendas .toque{display:none}" +
     ".aj-av-gratis{font-size:.88rem;margin:0 0 18px!important}" +
     ".aj-av-acc{display:flex;flex-wrap:wrap;gap:10px;align-items:center}" +
@@ -71,6 +71,7 @@
       '<h2 id="aj-av-tit">' + t.tit + '</h2>' +
       '<p id="aj-av-sub">' + t.sub + '</p>' +
       '<div class="aj-av-ti"></div>' +
+      '<p class="aj-av-nota">' + t.nota + '</p>' +
       '<div class="aj-av-acc"><button type="button" class="aj-av-seguir">' + t.seguir + '</button></div>' +
       '</div>' +
       '<div class="aj-av-img" aria-hidden="true"><img src="' + rutaImg + '" alt="" width="560" height="1187" decoding="async"></div>' +
