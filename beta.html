@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entra a la beta · Archery Journal</title>
+<meta name="description" content="Cómo instalar la versión de prueba de Archery Journal con «Mi club».">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0B1F3B">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/estilo.css?v=7f18f231">
+<style>
+/* Solo para esta página: no toca el estilo del resto de la web */
+.beta { max-width: 640px; margin: 0 auto; padding: 0 20px 72px; }
+.beta-cab { text-align: center; padding: clamp(36px, 8vw, 64px) 0 28px; }
+.beta-cab img { width: 88px; height: 88px; margin: 0 auto; border-radius: 23%; filter: drop-shadow(0 12px 22px rgba(11,31,59,.26)); }
+.beta-cab h1 { margin-top: 20px; font-weight: 800; font-size: clamp(38px, 9vw, 60px); line-height: 1; letter-spacing: -.04em; }
+.beta-cab p { margin: 14px auto 0; max-width: 26em; font-size: 19px; line-height: 1.4; color: var(--texto-2); }
+
+.aviso-nav { margin-bottom: 20px; padding: 16px 20px; border-radius: 18px; background: #fff6dc; border: 1.5px solid #e3bd4a; font-weight: 700; font-size: 17px; line-height: 1.45; }
+
+.elige-tel { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; border-radius: 20px; background: var(--suave); }
+.elige-tel button { position: relative; min-height: 54px; border: 0; border-radius: 15px; background: transparent; color: var(--texto-2); font: inherit; font-weight: 800; font-size: 18px; cursor: pointer; }
+.elige-tel button[aria-selected="true"] { background: #fff; color: var(--azul-osc); box-shadow: 0 1px 2px rgb(var(--sombra) / .1), 0 6px 14px -6px rgb(var(--sombra) / .25); }
+.elige-tel button[aria-selected="true"]::after { content: ""; position: absolute; left: 50%; bottom: 7px; width: 28px; margin-left: -14px; border-bottom: 3px solid var(--azul); border-radius: 2px; }
+.beta button:focus-visible, .beta summary:focus-visible, .beta video:focus-visible, .panel:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 15px; }
+
+.panel h2, .club h2 { margin-top: 34px; font-weight: 800; font-size: clamp(27px, 6vw, 36px); line-height: 1.05; letter-spacing: -.03em; }
+.beta .pasos li { padding-top: 20px; padding-bottom: 20px; }
+.beta .pasos li::before { top: 20px; transform: none; }
+.beta .pasos b { font-size: 20px; line-height: 1.25; }
+.ir { display: flex; align-items: center; justify-content: center; min-height: 54px; margin-top: 14px; padding: 12px 20px; border-radius: 999px; background: var(--azul); color: #fff; font-weight: 800; font-size: 18px; line-height: 1.2; text-align: center; text-decoration: none; }
+.ir:hover { background: #1d4fd0; }
+.pronto { margin-top: 24px; padding: 26px 24px; border-radius: 24px; background: #fff; box-shadow: var(--flota); }
+.pronto h2 { margin-top: 0; }
+.pronto p { margin-top: 10px; font-weight: 600; font-size: 18px; color: #33425c; }
+
+.mira { margin-top: 28px; }
+.mira video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 24px; background: var(--azul-osc); box-shadow: var(--flota); }
+.mira figcaption { margin-top: 10px; text-align: center; font-weight: 700; font-size: 15px; color: var(--texto-2); }
+
+.club { margin-top: 52px; padding-top: 6px; border-top: 2px solid var(--suave); }
+.nota { margin-top: 16px; font-weight: 600; font-size: 16px; line-height: 1.5; color: var(--texto-2); }
+
+.dudas { margin-top: 44px; display: grid; gap: 10px; }
+.dudas h2 { font-weight: 800; font-size: 26px; letter-spacing: -.02em; }
+.dudas details { background: #fff; border-radius: 18px; box-shadow: 0 1px 2px rgb(var(--sombra) / .06), 0 10px 24px -12px rgb(var(--sombra) / .2); }
+.dudas summary { padding: 17px 20px; font-weight: 800; font-size: 18px; line-height: 1.3; cursor: pointer; }
+.dudas details p { padding: 0 20px 18px; font-weight: 600; font-size: 17px; color: #33425c; }
+.dudas a, .nota a { color: var(--azul); font-weight: 800; }
+</style>
+<noscript><style>.panel[hidden] { display: block !important; } .elige-tel { display: none; }</style></noscript>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<main id="contenido" class="beta">
+
+  <header class="beta-cab">
+    <img src="assets/logo-256.png" width="88" height="88" alt="Archery Journal">
+    <h1>Entra a la beta.</h1>
+    <p>Prueba «Mi club» y entrena conectado con tu entrenador. Es una versión de prueba: algo puede fallar.</p>
+  </header>
+
+  <p class="aviso-nav" id="aviso-nav" hidden>Abre esta página en Chrome o Safari. Dentro de esta app, Google puede no dejarte entrar. Toca los tres puntos y elige abrir en el navegador.</p>
+
+  <div class="elige-tel" role="tablist" aria-label="Elige tu teléfono">
+    <button type="button" role="tab" id="t-android" aria-selected="true">Android</button>
+    <button type="button" role="tab" id="t-iphone" aria-selected="false" tabindex="-1">iPhone</button>
+  </div>
+
+  <!-- ANDROID: grupo de Google y enlace de Play. El segundo enlace es el de la prueba, no la ficha normal:
+       desde la ficha normal se descarga la versión pública, sin la beta. -->
+  <section class="panel" id="p-android" role="tabpanel" aria-labelledby="t-android">
+    <h2>Dos pasos en Android.</h2>
+    <ol class="pasos">
+      <li><b>Únete al grupo de Google</b>
+        <span>Hazlo con la misma cuenta que usas en Play Store. Cuando te aceptemos, sigue con el paso 2.</span>
+        <a class="ir" href="https://groups.google.com/g/archery-journal-probadores" rel="noopener">Unirme al grupo</a></li>
+      <li><b>Descarga la app en Play Store</b>
+        <span>Acepta participar en la prueba y descárgala. Si ya la tienes, actualízala.</span>
+        <a class="ir" href="https://play.google.com/apps/testing/com.utilityarchery.diario" rel="noopener">Ir a Play Store</a></li>
+    </ol>
+    <figure class="mira">
+      <video controls muted playsinline loading="lazy" preload="none" width="1080" height="1350" poster="assets/beta/android.jpg" aria-label="Vídeo sin sonido: cómo entrar a la beta en Android">
+        <source src="assets/beta/android.mp4" type="video/mp4">
+      </video>
+      <figcaption>Míralo en 20 segundos. No tiene sonido.</figcaption>
+    </figure>
+  </section>
+
+  <!-- IPHONE: pegar aquí el enlace público de TestFlight (https://testflight.apple.com/join/…).
+       Vacío = la página dice «muy pronto». -->
+  <section class="panel" id="p-iphone" role="tabpanel" aria-labelledby="t-iphone" data-testflight="" hidden>
+    <div class="pronto" id="iphone-pronto">
+      <h2>iPhone, muy pronto.</h2>
+      <p>Estamos preparando la invitación. Cuando esté lista, la encontrarás en esta misma página.</p>
+    </div>
+    <div id="iphone-listo" hidden>
+      <h2>Dos pasos en iPhone.</h2>
+      <ol class="pasos">
+        <li><b>Instala TestFlight</b>
+          <span>Es la app de Apple para probar versiones nuevas. Es gratis.</span>
+          <a class="ir" href="https://apps.apple.com/app/testflight/id899247664" rel="noopener">Instalar TestFlight</a></li>
+        <li><b>Abre la invitación</b>
+          <span>Se abre en TestFlight. Acéptala e instala Archery Journal.</span>
+          <a class="ir" id="ir-testflight" href="https://testflight.apple.com/" rel="noopener">Abrir la invitación</a></li>
+      </ol>
+      <figure class="mira">
+        <video controls muted playsinline loading="lazy" preload="none" width="1080" height="1350" poster="assets/beta/iphone.jpg" aria-label="Vídeo sin sonido: cómo entrar a la beta en iPhone">
+          <source src="assets/beta/iphone.mp4" type="video/mp4">
+        </video>
+        <figcaption>Míralo en 20 segundos. No tiene sonido.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="club">
+    <h2>Ya en la app, entra a tu club.</h2>
+    <ol class="pasos">
+      <li><b>Abre «Mi club»</b><span>Toca el botón de perfil, arriba a la derecha, y elige «Mi club».</span></li>
+      <li><b>Escribe el código de tu club</b><span>Te lo da tu entrenador. Cópialo con calma: solo puedes probar 3 códigos al día.</span></li>
+      <li><b>Crea tu cuenta y pide entrar</b><span>Cuando tu entrenador te acepte, verás tus entrenamientos ahí.</span></li>
+    </ol>
+    <p class="nota">Necesitas 13 años o más. Si eres menor de edad, pide permiso a tu mamá, papá o tutor.</p>
+  </section>
+
+  <section class="dudas">
+    <h2>¿Algo no sale?</h2>
+    <details data-solo="android"><summary>Play Store dice que la prueba no está disponible</summary>
+      <p>Puede que aún no te hayamos aceptado en el grupo, o que Play Store esté abierto con otra cuenta de Google. Revisa la cuenta y vuelve a intentarlo.</p></details>
+    <details><summary>No veo «Mi club» en la app</summary>
+      <p>Seguramente tienes la versión normal. Repite el paso 2 y actualiza la app.</p></details>
+    <details><summary>No tengo código</summary>
+      <p>Pídeselo a tu entrenador. Sin código puedes usar tu diario, pero no entrar a un club.</p></details>
+    <p class="nota">Si sigue sin salir, escríbenos a <a href="mailto:contacto@archeryjournal.app?subject=Beta%20de%20Archery%20Journal">contacto@archeryjournal.app</a>.</p>
+  </section>
+</main>
+<footer class="pie"><div class="in">
+  <p><a href="terminos.html#es">Términos y condiciones</a> · <a href="privacidad.html#es">Política de privacidad</a></p>
+</div></footer>
+<script>
+(() => {
+  const ids = ['android', 'iphone'];
+  const tab = id => document.getElementById('t-' + id), panel = id => document.getElementById('p-' + id);
+  const elige = id => ids.forEach(x => {
+    const si = x === id;
+    tab(x).setAttribute('aria-selected', si);
+    tab(x).tabIndex = si ? 0 : -1;
+    panel(x).hidden = !si;
+    document.querySelectorAll('[data-solo="' + x + '"]').forEach(e => { e.hidden = !si; });
+    if (!si) panel(x).querySelectorAll('video').forEach(v => v.pause());
+  });
+  ids.forEach((id, i) => {
+    tab(id).addEventListener('click', () => elige(id));
+    tab(id).addEventListener('keydown', e => {
+      const a = { ArrowRight: ids[1 - i], ArrowLeft: ids[1 - i], Home: ids[0], End: ids[1] }[e.key];
+      if (a) { e.preventDefault(); elige(a); tab(a).focus(); }
+    });
+  });
+
+  // iPhone: con enlace de TestFlight salen los pasos; sin él, «muy pronto»
+  const tf = panel('iphone').dataset.testflight;
+  if (/^https:\/\/testflight\.apple\.com\/join\/\w+$/.test(tf)) {
+    document.getElementById('ir-testflight').href = tf;
+    document.getElementById('iphone-listo').hidden = false;
+    document.getElementById('iphone-pronto').hidden = true;
+  }
+
+  // Se abre la pestaña del enlace (#iphone, #android) o la del teléfono que visita
+  const ua = navigator.userAgent;
+  const deApple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const delEnlace = () => ids.find(x => '#' + x === location.hash);
+  elige(delEnlace() || (deApple ? 'iphone' : 'android'));
+  addEventListener('hashchange', () => { const x = delEnlace(); if (x) elige(x); });
+
+  // El navegador de dentro de Instagram, Facebook o TikTok no sirve para entrar con Google
+  if (/Instagram|FBAN|FBAV|musical_ly|TikTok/i.test(ua)) document.getElementById('aviso-nav').hidden = false;
+})();
+</script>
+</body>
+</html>
