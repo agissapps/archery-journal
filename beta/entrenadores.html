@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beta para entrenadores · Archery Journal</title>
+<meta name="description" content="Cómo usar «Mi club» de Archery Journal con tus alumnos.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0B1F3B">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/estilo.css?v=7f18f231">
+<style>
+/* Solo para esta página: no toca el estilo del resto de la web */
+.beta { max-width: 640px; margin: 0 auto; padding: 0 20px 72px; }
+.beta-cab { text-align: center; padding: clamp(36px, 8vw, 64px) 0 28px; }
+.beta-cab img { width: 88px; height: 88px; margin: 0 auto; border-radius: 23%; filter: drop-shadow(0 12px 22px rgba(11,31,59,.26)); }
+.beta-cab h1 { margin-top: 20px; font-weight: 800; font-size: clamp(38px, 9vw, 60px); line-height: 1; letter-spacing: -.04em; }
+.beta-cab p { margin: 14px auto 0; max-width: 26em; font-size: 19px; line-height: 1.4; color: var(--texto-2); }
+
+
+
+.panel h2, .club h2 { margin-top: 34px; font-weight: 800; font-size: clamp(27px, 6vw, 36px); line-height: 1.05; letter-spacing: -.03em; }
+.beta .pasos li { padding-top: 20px; padding-bottom: 20px; }
+.beta .pasos li::before { top: 20px; transform: none; }
+.beta .pasos b { font-size: 20px; line-height: 1.25; }
+.ir { display: flex; align-items: center; justify-content: center; min-height: 54px; margin-top: 14px; padding: 12px 20px; border-radius: 999px; background: var(--azul); color: #fff; font-weight: 800; font-size: 18px; line-height: 1.2; text-align: center; text-decoration: none; }
+.ir:hover { background: #1d4fd0; }
+
+.mira { margin-top: 28px; }
+.mira video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 24px; background: var(--azul-osc); box-shadow: var(--flota); }
+.mira figcaption { margin-top: 10px; text-align: center; font-weight: 700; font-size: 15px; color: var(--texto-2); }
+
+.club { margin-top: 52px; padding-top: 6px; border-top: 2px solid var(--suave); }
+.nota { margin-top: 16px; font-weight: 600; font-size: 16px; line-height: 1.5; color: var(--texto-2); }
+
+.beta button:focus-visible, .beta summary:focus-visible, .beta video:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 15px; }
+.datos { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.datos li { padding: 9px 18px; border-radius: 999px; background: var(--suave); font-weight: 800; font-size: 17px; }
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<main id="contenido" class="beta">
+
+  <header class="beta-cab">
+    <img src="../assets/logo-256.png" width="88" height="88" alt="Archery Journal">
+    <h1>Prueba «Mi club» con tus alumnos.</h1>
+    <p>Ellos registran su sesión en el teléfono y tú la ves en tu computadora.</p>
+    <ul class="datos"><li>Hasta 10 alumnos</li></ul>
+  </header>
+
+  <section class="club">
+    <h2>En qué consiste.</h2>
+    <figure class="mira">
+      <video controls playsinline preload="none" width="1080" height="1350" poster="../assets/beta/entrenadores-beta.jpg" aria-label="Vídeo con voz: en qué consiste la beta para entrenadores">
+        <source src="../assets/beta/entrenadores-beta.mp4" type="video/mp4">
+      </video>
+      <figcaption>25 segundos. Tiene voz: sube el volumen.</figcaption>
+    </figure>
+  </section>
+
+  <section class="club">
+    <h2>Cómo funciona.</h2>
+    <figure class="mira">
+      <video controls playsinline preload="none" width="1080" height="1350" poster="../assets/beta/entrenadores-funciona.jpg" aria-label="Vídeo con voz: cómo funciona «Mi club» para entrenadores">
+        <source src="../assets/beta/entrenadores-funciona.mp4" type="video/mp4">
+      </video>
+      <figcaption>53 segundos. Tiene voz: sube el volumen.</figcaption>
+    </figure>
+  </section>
+
+  <section class="club">
+    <h2>Cómo participar.</h2>
+    <ol class="pasos">
+      <li><b>Entra a tu panel</b>
+        <span>Ábrelo en tu computadora con el correo y la contraseña que te mandamos. La primera vez necesitas una app de códigos en tu teléfono, como Google Authenticator.</span>
+        <a class="ir" href="https://archery-trainers.pages.dev" rel="noopener">Abrir el panel</a></li>
+      <li><b>Invita a tus alumnos</b>
+        <span>Mándales el código de tu club y la página archeryjournal.app/beta. Ahí les explicamos cómo instalar la app.</span></li>
+      <li><b>Acéptalos y entrenen</b>
+        <span>Sus solicitudes te llegan al panel. Si es menor de edad, necesitas el permiso de su mamá, papá o tutor.</span></li>
+      <li><b>Cuéntanos cómo te fue</b>
+        <span>Es una versión de prueba y algo puede fallar. Con lo que nos digas, la mejoramos.</span>
+        <a class="ir" href="mailto:contacto@archeryjournal.app?subject=Beta%20para%20entrenadores">Escribirnos</a></li>
+    </ol>
+    <p class="nota">Nuestro correo: contacto@archeryjournal.app</p>
+  </section>
+</main>
+<footer class="pie"><div class="in">
+  <p><a href="../terminos.html#es">Términos y condiciones</a> · <a href="../privacidad.html#es">Política de privacidad</a></p>
+</div></footer>
+</body>
+</html>
